@@ -1,0 +1,7 @@
+{
+  "name": "Casino",
+  "packageManager": "yarn@4.10.3",
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}
